@@ -1,0 +1,39 @@
+[
+  { "id": 1, 
+    "nombre": "Ana García", 
+    "programa": "Ingeniería de Sistemas", 
+    "semestre": 3, 
+    "promedio": 4.2 
+  },
+
+  { "id": 2, 
+    "nombre": "Carlos López", 
+    "programa": "Ingeniería Industrial", 
+    "semestre": 5, 
+    "promedio": 3.8 
+  },
+  { "id": 3, 
+    "nombre": "María Rodríguez", 
+    "programa": "Ingeniería de Sistemas", 
+    "semestre": 3, 
+    "promedio": 4.5 
+  },
+  { "id": 4, 
+    "nombre": "José Martínez", 
+    "programa": "Administración", 
+    "semestre": 1, 
+    "promedio": 3.2 
+  },
+  { "id": 5, 
+    "nombre": "Laura Sánchez", 
+    "programa": "Ingeniería de Sistemas", 
+    "semestre": 5, 
+    "promedio": 4.0 
+  },
+  { "id": 6, 
+    "nombre": "Pedro Gómez", 
+    "programa": "Ingeniería Industrial", 
+    "semestre": 3, 
+    "promedio": 3.5 
+  }
+]
